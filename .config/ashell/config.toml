@@ -1,0 +1,60 @@
+# ─────────────────────────────────────────────────────────────
+#  ashell — Tokyo Night
+#  Backup of previous config: config.toml.bak-20260807
+# ─────────────────────────────────────────────────────────────
+
+# Position of the bar: "Top" or "Bottom"
+position = "Top"
+
+# Define which modules you want to see and where
+[modules]
+left   = [ "Workspaces" ]
+center = [ "WindowTitle" ]
+right  = [ "SystemInfo", "Tempo", [ "Privacy", "Settings" ] ]
+
+# Format for the Tempo (clock) module
+[tempo]
+format = "%a %d %b  %R" # Example: "Mon 05 May  14:30"
+
+# ─────────────────────────────────────────────────────────────
+#  Appearance
+# ─────────────────────────────────────────────────────────────
+[appearance]
+# Floating rounded "islands" look
+style        = "Islands"
+font_name    = "Noto Sans"
+scale_factor = 1.0
+# Slight transparency so the bar sits softly over the wallpaper
+opacity      = 0.92
+
+# Palette
+success_color = "#9ece6a"
+warning_color = "#e0af68"
+danger_color  = "#f7768e"
+text_color    = "#c0caf5"
+
+# Per-monitor workspace indicator gradient (blue → purple → teal)
+workspace_colors         = [ "#7aa2f7", "#bb9af7", "#2ac3de" ]
+special_workspace_colors = [ "#f7768e", "#ff9e64" ]
+
+# Accent used for interactive elements, with hover/contrast variants
+[appearance.primary_color]
+base   = "#7aa2f7"
+strong = "#8aacff"
+weak   = "#6988e6"
+text   = "#1a1b26"
+
+# Layered surface tones (deep navy base graduating toward the text color)
+[appearance.background_color]
+base    = "#1a1b26"
+weakest = "#16161e"
+weaker  = "#1f2335"
+weak    = "#24283b"
+neutral = "#2f3549"
+strong  = "#414868"
+text    = "#c0caf5"
+
+# Menus: a touch more transparent than the bar, with a soft backdrop blur
+[appearance.menu]
+opacity  = 0.88
+backdrop = 0.35

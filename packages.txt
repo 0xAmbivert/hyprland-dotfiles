@@ -1,0 +1,49 @@
+# Hyprland core
+hyprland
+hyprlock
+hypridle
+hyprshot
+
+# Wayland essentials
+waybar
+wofi
+kitty
+dunst
+polkit-gnome
+nautilus
+
+# Wallpapers
+waypaper
+
+# System monitoring
+btop
+fastfetch
+
+# Audio
+pipewire
+wireplumber
+playerctl
+
+# Display
+brightnessctl
+
+# Fonts
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+noto-fonts-extra
+ttf-nerd-fonts-symbols
+ttf-nerd-fonts-symbols-common
+adwaita-fonts
+gnu-free-fonts
+
+# GTK theming
+gtk3
+gtk4
+xsettingsd
+
+# Utilities
+git
+curl
+wget
+unzip
