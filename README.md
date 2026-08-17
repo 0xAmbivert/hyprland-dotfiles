@@ -62,6 +62,16 @@ Edit the files in `.config/` to customize:
 - Noto Sans CJK
 - Noto Sans Emoji
 
+## Wallpaper Setup
+
+Wallpapers are not included. After install:
+
+```bash
+mkdir -p ~/wallpapers
+# Copy your wallpapers there
+waypaper  # to select one
+```
+
 ## Notes
 
 - Uses `awww` as wallpaper backend (install separately if needed)
