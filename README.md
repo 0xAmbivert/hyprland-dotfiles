@@ -2,6 +2,12 @@
 
 My personal Hyprland configuration for Arch Linux. Clone and install to get my exact setup.
 
+## Preview
+
+![Screenshot 1](screenshots/screenshot-1.png)
+![Screenshot 2](screenshots/screenshot-2.png)
+![Screenshot 3](screenshots/screenshot-3.png)
+
 ## What's Included
 
 - **Hyprland** - Window manager config (Lua format)
@@ -71,6 +77,21 @@ mkdir -p ~/wallpapers
 # Copy your wallpapers there
 waypaper  # to select one
 ```
+
+### Hosting Your Wallpapers
+
+If you want to share your wallpaper collection, here are the best options:
+
+| Service | Best For | Limit |
+|---------|----------|-------|
+| **Google Drive** | Large collections, easy sharing | 15GB free |
+| **Catbox.moe** | Quick uploads, no account needed | 200MB per file |
+| **Litterbox.catbox.moe** | Temporary hosting | 1GB per file |
+| **Imgur** | Albums, public sharing | 50MB per image |
+| **GitHub + Git LFS** | Small curated sets | 1GB free |
+| **Pixhost.to** | High-quality images | Unlimited |
+
+**Recommended:** Google Drive for large collections, Catbox for quick shares.
 
 ## Notes
 
