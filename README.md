@@ -21,7 +21,7 @@ My personal Hyprland configuration for Arch Linux. Clone and install to get my e
 ## Quick Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hyprland-dotfiles.git
+git clone https://github.com/0xAmbivert/hyprland-dotfiles.git
 cd hyprland-dotfiles
 ./install.sh
 ```
