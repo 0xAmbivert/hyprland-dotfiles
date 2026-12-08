@@ -16,6 +16,7 @@ My personal Hyprland configuration for Arch Linux. Clone and install to get my e
 - **Fastfetch** - System info display
 - **GTK3/GTK4** - App theming with Breeze Dark
 - **Xsettingsd** - GTK settings daemon
+- **Dunst** - Notification daemon
 - **Shell** - .zshrc and .bashrc
 
 ## Quick Install
@@ -45,12 +46,12 @@ cd hyprland-dotfiles
 | SUPER + V | Toggle float |
 | SUPER + R | Reload Hyprland |
 | SUPER + D | App launcher (walker) |
-| SUPER + B | Browser (Chrome) |
-| SUPER + W | Random wallpaper |
+| SUPER + B | Browser (Brave) |
+| SUPER + W | Next wallpaper |
 | SUPER + L | Lock screen |
 | SUPER + 1-0 | Switch workspace |
 | SUPER + SHIFT + 1-0 | Move to workspace |
-| CTRL+SHIFT+S | Screenshot (region) |
+| SUPER + SHIFT + S | Screenshot (region) |
 
 ## Customization
 

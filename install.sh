@@ -66,7 +66,7 @@ print_msg "Backing up existing configs..."
 BACKUP_DIR="$HOME/.config-backup-$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$BACKUP_DIR"
 
-for dir in hypr ashell waypaper fastfetch gtk-3.0 gtk-4.0 xsettingsd; do
+for dir in hypr ashell waypaper fastfetch gtk-3.0 gtk-4.0 xsettingsd dunst; do
     if [ -d "$HOME/.config/$dir" ]; then
         cp -r "$HOME/.config/$dir" "$BACKUP_DIR/"
         print_msg "Backed up .config/$dir"
@@ -90,12 +90,20 @@ print_msg "Installing dotfiles..."
 mkdir -p "$HOME/.config"
 
 # Copy .config directories
-for dir in hypr ashell waypaper fastfetch gtk-3.0 gtk-4.0 xsettingsd; do
+for dir in hypr ashell waypaper fastfetch gtk-3.0 gtk-4.0 xsettingsd dunst; do
     if [ -d "$SCRIPT_DIR/.config/$dir" ]; then
         cp -r "$SCRIPT_DIR/.config/$dir" "$HOME/.config/"
         print_msg "Installed .config/$dir"
     fi
 done
+
+# Copy local scripts
+if [ -d "$SCRIPT_DIR/.local/bin" ]; then
+    mkdir -p "$HOME/.local/bin"
+    cp -r "$SCRIPT_DIR/.local/bin/"* "$HOME/.local/bin/"
+    chmod +x "$HOME/.local/bin/"*
+    print_msg "Installed .local/bin scripts"
+fi
 
 # Copy shell configs
 for file in .zshrc .bashrc; do
